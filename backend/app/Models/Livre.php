@@ -23,3 +23,14 @@ class Livre extends Model
         'quantite' => 'integer',
     ];
 }
+    protected $fillable = [
+    'titre',
+    'auteur',
+    'prix',
+    'quantite',
+];
+protected $casts = [
+    'prix' => 'decimal:2',
+    'quantite' => 'integer',
+];
+}
